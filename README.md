@@ -1,11 +1,5 @@
 # Plants vs. Zombies: Game of The Year Edition Archipelago Setup Guide
 
-# Disclaimer
-This client was built upon a [stable decompilation](https://github.com/InLiothixi/stabledecompile) project of 
-Plants vs. Zombies: Game of The Year, made by InLiothixi.
-If you would like to build the client yourself, refer to the [guide](BUILD.md) 
-found in the project's repository. 
-
 # Requirements
 - A legally obtained copy of Plants vs. Zombies: Game of The Year Edition (Steam, EA launcher, disc version all should work).
 - [The Plants vs. Zombies apworld](https://github.com/dannybonz/replanted_archipelago/releases/latest)
@@ -36,3 +30,9 @@ channel in the `Custom Games N-Z` category. \
 Depending on your issue you should contact the following developer (these are their discord names):
 - If you have **client related issues** contact Victor Tran.
 - If you have **apworld related issues** contact Bonzorio (PvZ/K-On! AP Dev).
+
+# About this implementation
+This client was built upon a [stable decompilation](https://github.com/InLiothixi/stabledecompile) project of 
+Plants vs. Zombies: Game of The Year, made by InLiothixi.
+If you would like to build the client yourself, refer to the [guide](BUILD.md) 
+found in the project's repository. 
