@@ -358,16 +358,23 @@ void DialogueEditor::ImGuiDraw()
                 });
                 d->mAP->set_data_package_changed_handler([this](const nlohmann::json& json)
                 {
-                    auto gameName = d->mAP->get_player_game(d->mAP->get_player_number());
+                   auto gameName = d->mAP->get_player_game(d->mAP->get_player_number());
+                   std::string newName;
 
-                    const char* filterPatterns[] = {"*.json"};
-                    const char* file_path = tinyfd_saveFileDialog(
-                        "Save Dialogue File",
-                        (gameName + ".json").c_str(),
-                        1,
-                        filterPatterns,
-                        "JSON file"
-                    );
+                   for (auto c : gameName) {
+                       if (std::isalnum(c)) {
+                           newName += c;
+                       }
+                   }
+
+                   const char* filterPatterns[] = {"*.json"};
+                   const char* file_path = tinyfd_saveFileDialog(
+                       "Save Dialogue File",
+                       (newName + ".json").c_str(),
+                       1,
+                       filterPatterns,
+                       "JSON file"
+                   );
 
                     if (file_path)
                     {
