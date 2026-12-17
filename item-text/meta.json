@@ -6,5 +6,9 @@
     "Candy Box 2": {
         "strings": ["/item-text/candy-box-2.json"],
         "matureGame": false
+    },
+    "Metroid: Zero Mission": {
+        "strings": ["/item-text/metroid-zero-mission.json"],
+        "matureGame": false
     }
 }

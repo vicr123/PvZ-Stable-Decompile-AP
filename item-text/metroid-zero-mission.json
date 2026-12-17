@@ -1,0 +1,97 @@
+{
+    "dialogue": {
+        "Bomb": {
+            "awardScreen": "{{item}}s allow Samus to break through obstacles and gain small bursts of height",
+            "crazyDave": "SPUDOW! This {{item}} for {{player}} will let them blow up stuff and find hidden passages!"
+        },
+        "Charge Beam": {
+            "awardScreen": "The {{item}} lets Samus charge her beam to deal more damage ass well as damage enemies by jumping into them",
+            "crazyDave": "Good ole' {{item}}! {{player}} can charge their shots for some serious damage with this guy!"
+        },
+        "Energy Tank": {
+            "awardScreen": "An {{item}} increases Samus's energy reserves by 100",
+            "crazyDave": "An {{item}} will permanently increase {{player}}'s health by 100!"
+        },
+        "Fully Powered Suit": {
+            "awardScreen": "The {{item}} gives functionality to Samus's Plasma Beam, Gravity Suit, and Space Jump",
+            "crazyDave": "A {{item}}! This 3-for-1 combo gives {{player}} the Plasma Beam, Gravity Suit, and Space Jump! It's a steal!"
+        },
+        "Gravity Suit": {
+            "awardScreen": "The {{item}} allows Samus full mobility in liquids, lava immunity, and provides additional damage resistance",
+            "crazyDave": "The {{item}} will let {{player}} zoom through water like a dolphin! Lava too!"
+        },
+        "Hi-Jump": {
+            "awardScreen": "The {{item}} increases Samus's jump height",
+            "crazyDave": "Sproing! Sproing! The {{item}} will let {{player}} jump high into the air!"
+        },
+        "Ice Beam": {
+            "awardScreen": "The {{item}} upgrades Samus's beam to freeze enemies",
+            "crazyDave": "The {{item}} is an upgrade that will let {{player}}'s beam freeze enemies solid!"
+        },
+        "Long Beam": {
+            "awardScreen": "The {{item}} upgrades the range of Samus's beam",
+            "crazyDave": "The {{item}} will greatly extend the range of {{player}}'s beam!"
+        },
+        "Metroid DNA": {
+            "awardScreen": "If Samus collects enough {{item}}, she can reach Mecha Ridley and escape the Space Pirate Mothership",
+            "crazyDave": "When {{player}} collects enough of this {{item}}, they can fight Mecha Ridley and beat the game!"
+        },
+        "Missile Tank": {
+            "awardScreen": "A {{item}} will increase Samus's Missile ammo by 5",
+            "crazyDave": "This {{item}} for {{player}} will allow them to hold 5 more missiles! Where does Samus keep all these anyway?"
+        },
+        "Morph Ball": {
+            "awardScreen": "The {{item}} allow Samus to navigate through tunnels and roll under obstacles",
+            "crazyDave": "{{player}} will need the {{item}} to navigate small tunnels! y cant metroid crawl? BECAUSE SHE'S CRAAAAZY!!!!"
+        },
+        "Nothing": {
+            "awardScreen": "What? Nothing...? Seriously!?",
+            "crazyDave": "{{player}}'s \"{{item}}.\" Why am I selling this again?"
+        },
+        "Plasma Beam": {
+            "awardScreen": "The {{item}} upgrades Samus's beam to pierce through enemies",
+            "crazyDave": "{{player}}'s {{item}} will pierce through enemies! A must-have for those pesky Black Space Pirates!"
+        },
+        "Power Bomb Tank": {
+            "awardScreen": "A {{item}} will increase Samus's Power Bomb ammo by 2",
+            "crazyDave": "A {{item}} for {{player}}, increasing their ammo by 2! Just one of these would clear the whole lawn!"
+        },
+        "Power Grip": {
+            "awardScreen": "The {{item}} will let Samus grab onto and hang off of ledges",
+            "crazyDave": "With the {{item}}, {{player}} will be able to grab onto and hang off of ledges!"
+        },
+        "Screw Attack": {
+            "awardScreen": "The {{item}} lets Samus rip through enemies by somersaulting into them",
+            "crazyDave": "The one and only {{item}}! This lovely piece will let {{player}} tear through enemies just by jumping into them!"
+        },
+        "Space Jump": {
+            "awardScreen": "The {{item}} allows Samus to continuously jump through the air",
+            "crazyDave": "The {{item}} will let {{player}} continuously soar through the air!"
+        },
+        "Speed Booster": {
+            "awardScreen": "The {{item}} allows Samus to reach high speeds and cross large distances",
+            "crazyDave": "With the {{item}}, {{player}} will be capable reaching incredibly high speeds!"
+        },
+        "Spring Ball": {
+            "awardScreen": "The {{item}} will allow Samus to jump while in the Morph Ball",
+            "crazyDave": "The {{item}} is a useful item that lets {{player}} jump while in their Morph Ball!"
+        },
+        "Super Missile Tank": {
+            "awardScreen": "A {{item}} will increase Samus's Super Missile ammo by 2",
+            "crazyDave": "This {{item}} for {{player}} will let them hold 2 more Super Missiles! Like firing Squash out of a can!"
+        },
+        "Varia Suit": {
+            "awardScreen": "The {{item}} gives Samus immunity to heated rooms and acid, and provides additional damage resistance",
+            "crazyDave": "The {{item}} will provide {{player}} with protection from heated roomas and acid! It gives a defence boost too!"
+        },
+        "Wall Jump": {
+            "awardScreen": "The {{item}} allows Samus to scale walls",
+            "crazyDave": "The {{item}} will enable {{player}} to scale walls! I used to know a plumber who was really good at it!"
+        },
+        "Wave Beam": {
+            "awardScreen": "The {{item}} upgrades Samus's beam to travel through walls",
+            "crazyDave": "The {{item}} is an upgrade for {{player}}'s beam that will let it travel through walls!"
+        }
+    },
+    "gameName": "Metroid: Zero Mission"
+}
