@@ -16,7 +16,7 @@ The following steps are the same, no matter what you choose in the last step:
 - Extract the contents to a directory of your choice.
   - **Do not replace the files from your original PvZ: GOTY install.** This mod is a completely seperate version, and will not overwrite any data from your installed copy of PvZ: GOTY.
   - If you are updating the mod, you should overwrite the old files from the mod with the new files.
-- Now open `PlantsVsZombies.exe` to launch the Archipelago Mod!
+- Now open `PlantsVsZombies.exe` from the extraction to launch the Archipelago Mod! **(Not from Steam!)**
   - If the mod cannot find your PvZ install, it will ask for it. Find the `main.pak` file from your original copy of Plants vs. Zombies: Game of the Year edition.
   - If you want to use the assets from a specific copy of PvZ, copy the `main.pak` file and `properties` folder from your PvZ install into the folder with the rest of the unzipped mod files.
 
