@@ -10,5 +10,9 @@
     "Metroid: Zero Mission": {
         "strings": ["/item-text/metroid-zero-mission.json"],
         "matureGame": false
+    },
+    "ULTRAKILL": {
+        "strings": ["/item-text/ultrakill.json"],
+        "matureGame": false
     }
 }

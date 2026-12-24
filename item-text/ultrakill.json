@@ -1,0 +1,633 @@
+{
+    "dialogue": {
+        "+10,000P": {
+            "awardScreen": "{{player}} is now a little bit richer!",
+            "crazyDave": "Free money wouldn't hurt, right?"
+        },
+        "0-1: INTO THE FIRE": {
+            "awardScreen": "{{item}} has been unlocked!",
+            "crazyDave": ""
+        },
+        "0-2: THE MEATGRINDER": {
+            "awardScreen": "{{item}} has been unlocked!",
+            "crazyDave": ""
+        },
+        "0-3: DOUBLE DOWN": {
+            "awardScreen": "{{item}} has been unlocked!",
+            "crazyDave": ""
+        },
+        "0-4: A ONE-MACHINE ARMY": {
+            "awardScreen": "{{item}} has been unlocked!",
+            "crazyDave": ""
+        },
+        "0-5: CERBERUS": {
+            "awardScreen": "{{item}} has been unlocked!",
+            "crazyDave": ""
+        },
+        "0-E: THIS HEAT, AN EVIL HEAT": {
+            "awardScreen": "{{item}} has been unlocked!",
+            "crazyDave": ""
+        },
+        "0-S: SOMETHING WICKED": {
+            "awardScreen": "{{game}} can be a horror game now!",
+            "crazyDave": ""
+        },
+        "1-1: HEART OF THE SUNRISE": {
+            "awardScreen": "{{item}} has been unlocked!",
+            "crazyDave": ""
+        },
+        "1-2: THE BURNING WORLD": {
+            "awardScreen": "{{item}} has been unlocked!",
+            "crazyDave": ""
+        },
+        "1-3: HALLS OF SACRED REMAINS": {
+            "awardScreen": "{{item}} has been unlocked!",
+            "crazyDave": ""
+        },
+        "1-4: CLAIR DE LUNE": {
+            "awardScreen": "{{item}} has been unlocked!",
+            "crazyDave": ""
+        },
+        "1-E: ...THEN FELL THE ASHES": {
+            "awardScreen": "{{item}} has been unlocked!",
+            "crazyDave": ""
+        },
+        "1-S: THE WITLESS": {
+            "awardScreen": "{{game}} can be a puzzle game now!",
+            "crazyDave": ""
+        },
+        "2-1: BRIDGEBURNER": {
+            "awardScreen": "{{item}} has been unlocked!",
+            "crazyDave": ""
+        },
+        "2-2: DEATH AT 20,000 VOLTS": {
+            "awardScreen": "{{item}} has been unlocked!",
+            "crazyDave": ""
+        },
+        "2-3: SHEER HEART ATTACK": {
+            "awardScreen": "{{item}} has been unlocked!",
+            "crazyDave": ""
+        },
+        "2-4: COURT OF THE CORPSE KING": {
+            "awardScreen": "{{item}} has been unlocked!",
+            "crazyDave": ""
+        },
+        "2-S: ALL IMPERFECT LOVE SONG": {
+            "awardScreen": "{{game}} can be a visual novel now!",
+            "crazyDave": ""
+        },
+        "3-1: BELLY OF THE BEAST": {
+            "awardScreen": "{{item}} has been unlocked!",
+            "crazyDave": ""
+        },
+        "3-2: IN THE FLESH": {
+            "awardScreen": "{{item}} has been unlocked!",
+            "crazyDave": ""
+        },
+        "4-1: SLAVES TO POWER": {
+            "awardScreen": "{{item}} has been unlocked!",
+            "crazyDave": ""
+        },
+        "4-2: GOD DAMN THE SUN": {
+            "awardScreen": "{{item}} has been unlocked!",
+            "crazyDave": ""
+        },
+        "4-3: A SHOT IN THE DARK": {
+            "awardScreen": "{{item}} has been unlocked!",
+            "crazyDave": ""
+        },
+        "4-4: CLAIR DE SOLEIL": {
+            "awardScreen": "{{item}} has been unlocked!",
+            "crazyDave": ""
+        },
+        "4-S: CLASH OF THE BRANDICOOT": {
+            "awardScreen": "{{game}} can be a 3D platformer now!",
+            "crazyDave": ""
+        },
+        "5-1: IN THE WAKE OF POSEIDON": {
+            "awardScreen": "{{item}} has been unlocked!",
+            "crazyDave": ""
+        },
+        "5-2: WAVES OF THE STARLESS SEA": {
+            "awardScreen": "{{item}} has been unlocked!",
+            "crazyDave": ""
+        },
+        "5-3: SHIP OF FOOLS": {
+            "awardScreen": "{{item}} has been unlocked!",
+            "crazyDave": ""
+        },
+        "5-4: LEVIATHAN": {
+            "awardScreen": "{{item}} has been unlocked!",
+            "crazyDave": ""
+        },
+        "5-S: I ONLY SAY MORNING": {
+            "awardScreen": "{{game}} can be a fishing simulator now!",
+            "crazyDave": ""
+        },
+        "6-1: CRY FOR THE WEEPER": {
+            "awardScreen": "{{item}} has been unlocked!",
+            "crazyDave": ""
+        },
+        "6-2: AESTHETICS OF HATE": {
+            "awardScreen": "{{item}} has been unlocked!",
+            "crazyDave": ""
+        },
+        "7-1: GARDEN OF FORKING PATHS": {
+            "awardScreen": "{{item}} has been unlocked!",
+            "crazyDave": ""
+        },
+        "7-2: LIGHT UP THE NIGHT": {
+            "awardScreen": "{{item}} has been unlocked!",
+            "crazyDave": ""
+        },
+        "7-3: NO SOUND, NO MEMORY": {
+            "awardScreen": "{{item}} has been unlocked!",
+            "crazyDave": ""
+        },
+        "7-4: ...LIKE ANTENNAS TO HEAVEN": {
+            "awardScreen": "{{item}} has been unlocked!",
+            "crazyDave": ""
+        },
+        "7-S: HELL BATH NO FURY": {
+            "awardScreen": "{{game}} can be a cleaning simulator now!",
+            "crazyDave": ""
+        },
+        "8-1: HURTBREAK WONDERLAND": {
+            "awardScreen": "{{item}} has been unlocked!",
+            "crazyDave": ""
+        },
+        "8-2: THROUGH THE MIRROR": {
+            "awardScreen": "{{item}} has been unlocked!",
+            "crazyDave": ""
+        },
+        "8-3: DISINTEGRATION LOOP": {
+            "awardScreen": "{{item}} has been unlocked!",
+            "crazyDave": "Wake up, kid, we're going into         FRAUD /// THIRD DISINTEGRATION LOOP"
+        },
+        "8-4: FINAL FLIGHT": {
+            "awardScreen": "{{item}} has been unlocked!",
+            "crazyDave": ""
+        },
+        "Air Jump": {
+            "awardScreen": "{{player}} can use wall jumps mid-air for 15 seconds!",
+            "crazyDave": ""
+        },
+        "Blue Skull (0-2)": {
+            "awardScreen": "Important key for the secret exit in level 0-2!",
+            "crazyDave": "This skull can lead to something wicked..."
+        },
+        "Blue Skull (0-E)": {
+            "awardScreen": "One of the two skulls that will start the heat... An evil heat",
+            "crazyDave": ""
+        },
+        "Blue Skull (0-S)": {
+            "awardScreen": "Required skull for the door to the red skull in level 0-S!",
+            "crazyDave": ""
+        },
+        "Blue Skull (1-1)": {
+            "awardScreen": "One of the two skulls required for completing level 1-1!",
+            "crazyDave": ""
+        },
+        "Blue Skull (1-2)": {
+            "awardScreen": "One of the two optional skulls for level 1-2!",
+            "crazyDave": ""
+        },
+        "Blue Skull (1-3)": {
+            "awardScreen": "A skull that can lead to an exit from level 1-3!",
+            "crazyDave": ""
+        },
+        "Blue Skull (1-4)": {
+            "awardScreen": "Optional skull for level 1-4!",
+            "crazyDave": ""
+        },
+        "Blue Skull (1-E)": {
+            "awardScreen": "Required skull for level 1-E that will lead to the final room!",
+            "crazyDave": ""
+        },
+        "Blue Skull (2-3)": {
+            "awardScreen": "One of the two skulls required for completing level 2-3!",
+            "crazyDave": ""
+        },
+        "Blue Skull (2-4)": {
+            "awardScreen": "One of the two skulls required for completing level 2-4!",
+            "crazyDave": ""
+        },
+        "Blue Skull (4-2)": {
+            "awardScreen": "One of the two skulls required for completing level 4-2!",
+            "crazyDave": ""
+        },
+        "Blue Skull (4-3)": {
+            "awardScreen": "This skull can help summon the Mysterious Druid Knight (and Owl) in level 4-3!",
+            "crazyDave": ""
+        },
+        "Blue Skull (4-4)": {
+            "awardScreen": "This skull can open a shortcut in level 4-4!",
+            "crazyDave": ""
+        },
+        "Blue Skull (5-1)": {
+            "awardScreen": "This skull is required for completing level 5-1!",
+            "crazyDave": ""
+        },
+        "Blue Skull (5-2)": {
+            "awardScreen": "This skull can summon a massive ferry in level 5-2!",
+            "crazyDave": ""
+        },
+        "Blue Skull (5-3)": {
+            "awardScreen": "This skull can open the split-color door in level 5-3!",
+            "crazyDave": ""
+        },
+        "Blue Skull (7-1)": {
+            "awardScreen": "One of the two skulls required for completing level 7-1!",
+            "crazyDave": ""
+        },
+        "Blue Skull (7-S)": {
+            "awardScreen": "One of the two skulls required to start a cleaning session in level 7-S!",
+            "crazyDave": ""
+        },
+        "Blue Skull (8-1)": {
+            "awardScreen": "One of the two skulls required for unlocking the second half of level 8-1!",
+            "crazyDave": ""
+        },
+        "Blue Skull (8-2)": {
+            "awardScreen": "One of the two skulls required for completing level 8-2!",
+            "crazyDave": ""
+        },
+        "Blue Skull (8-3)": {
+            "awardScreen": "Required skull for completing level 8-3!",
+            "crazyDave": ""
+        },
+        "Blue Skull (8-4)": {
+            "awardScreen": "Optional skull that might help {{player}} get into the boss arena in level 8-4!",
+            "crazyDave": ""
+        },
+        "Blue Skull (P-2)": {
+            "awardScreen": "Required skull for activating the elevator to the prison in level P-2...",
+            "crazyDave": ""
+        },
+        "Clash Mode": {
+            "awardScreen": "{{player}} can play as Crash Bandicoot???",
+            "crazyDave": ""
+        },
+        "Confusing Aura": {
+            "awardScreen": "Enemies ignore {{player}} and attack each other for 15 seconds!",
+            "crazyDave": ""
+        },
+        "Dual Wield": {
+            "awardScreen": "{{player}} got +1 weapon for 15 seconds!",
+            "crazyDave": "Double the WEAPONS, double the FUN!"
+        },
+        "Feedbacker": {
+            "awardScreen": "Now {{player}} can parry enemies and their projectiles!",
+            "crazyDave": "Let {{player}} send some FEEDBACK to enemies!"
+        },
+        "Hands-Free Mode": {
+            "awardScreen": "{{player}} is unable to use hands for 15 seconds :(",
+            "crazyDave": "If you have weapons, why do you need hands?"
+        },
+        "Hard Damage": {
+            "awardScreen": "{{player}}'s max HP was reduced by 75 :(",
+            "crazyDave": "Don't buy this, you wouldn't hurt your fellow {{player}}, right?"
+        },
+        "Infinite Stamina": {
+            "awardScreen": "{{player}} can dash infinitely for 15 seconds!",
+            "crazyDave": ""
+        },
+        "Knuckleblaster": {
+            "awardScreen": "Now {{player}} can break shields!",
+            "crazyDave": "Why would you blast Knuckles? He's a tough guy! Wait, this item doesn't even belong to Sonic's game!"
+        },
+        "LAYER 1: LIMBO": {
+            "awardScreen": "{{player}} has access to every level in {{item}}",
+            "crazyDave": ""
+        },
+        "LAYER 2: LUST": {
+            "awardScreen": "{{player}} has access to every level in {{item}}",
+            "crazyDave": ""
+        },
+        "LAYER 3: GLUTTONY": {
+            "awardScreen": "{{player}} has access to every level in {{item}}",
+            "crazyDave": ""
+        },
+        "LAYER 4: GREED": {
+            "awardScreen": "{{player}} has access to every level in {{item}}",
+            "crazyDave": ""
+        },
+        "LAYER 5: WRATH": {
+            "awardScreen": "{{player}} has access to every level in {{item}}",
+            "crazyDave": ""
+        },
+        "LAYER 6: HERESY": {
+            "awardScreen": "{{player}} has access to every level in {{item}}",
+            "crazyDave": ""
+        },
+        "LAYER 7: VIOLENCE": {
+            "awardScreen": "{{player}} has access to every level in {{item}}",
+            "crazyDave": ""
+        },
+        "LAYER 8: FRAUD": {
+            "awardScreen": "{{player}} has access to every level in {{item}}",
+            "crazyDave": ""
+        },
+        "Limbo Switch I": {
+            "awardScreen": "Somewhere in the depths of Limbo, a mechanism is set in motion",
+            "crazyDave": ""
+        },
+        "Limbo Switch II": {
+            "awardScreen": "Somewhere in the depths of Limbo, a mechanism is set in motion",
+            "crazyDave": ""
+        },
+        "Limbo Switch III": {
+            "awardScreen": "Somewhere in the depths of Limbo, a mechanism is set in motion",
+            "crazyDave": ""
+        },
+        "Limbo Switch IV": {
+            "awardScreen": "Somewhere in the depths of Limbo, a mechanism is set in motion",
+            "crazyDave": ""
+        },
+        "Nailgun - Alternate": {
+            "awardScreen": "Now {{player}} can switch nailguns to sawblades!",
+            "crazyDave": ""
+        },
+        "Nailgun - Attractor": {
+            "awardScreen": "A nailgun with limited ammo that can shoot magnets!",
+            "crazyDave": "Nails aren't attractive, flowers are!"
+        },
+        "Nailgun - JumpStart": {
+            "awardScreen": "A nailgun that can attach an electric cable to an enemy!",
+            "crazyDave": "Did you know that carts can be sped up with JumpStart?"
+        },
+        "Nailgun - Overheat": {
+            "awardScreen": "A nailgun that can shoot a quick burst of bullets!",
+            "crazyDave": "Snow Pea doesn't come in a bundle! {{player}} has to manage overheat themselves!"
+        },
+        "Nailgun - Standard": {
+            "awardScreen": "Now {{player}} can switch sawblades to nailguns!",
+            "crazyDave": ""
+        },
+        "OVERTURE: THE MOUTH OF HELL": {
+            "awardScreen": "",
+            "crazyDave": ""
+        },
+        "Overheal": {
+            "awardScreen": "{{player}}'s health has been set to 200!",
+            "crazyDave": ""
+        },
+        "P-1: SOUL SURVIVOR": {
+            "awardScreen": "{{item}} has been unlocked!",
+            "crazyDave": "Thy end is now!"
+        },
+        "P-2: WAIT OF THE WORLD": {
+            "awardScreen": "{{item}} has been unlocked!",
+            "crazyDave": "Do not approach it! Do not let it look at you! Stay vigilant, and most importantly... have fun!"
+        },
+        "Quick Charge": {
+            "awardScreen": "{{player}}'s weapons and abilities are recharging very fast for 15 seconds!",
+            "crazyDave": ""
+        },
+        "Radiant Aura": {
+            "awardScreen": "Enemies are stronger and faster for 15 seconds!",
+            "crazyDave": "Heh, that's only 10% of Sunflower's aura!"
+        },
+        "Railcannon - Electric": {
+            "awardScreen": "Railcannon that can pierce through an unlimited number of enemies!",
+            "crazyDave": "Electricity is a dangerous thing! That's why you should buy THIS!"
+        },
+        "Railcannon - Malicious": {
+            "awardScreen": "Railcannon that can make a huge explosion!",
+            "crazyDave": "Combine this bad boy with Core Eject! KABOOM!!!"
+        },
+        "Railcannon - Screwdriver": {
+            "awardScreen": "Railcannon that can attach a drill to an enemy to create a healing fountain!",
+            "crazyDave": "If a screwdriver exists, why has nobody invented an UNscrewdriver?"
+        },
+        "Red Skull (0-E)": {
+            "awardScreen": "One of the two skulls that will start the heat... An evil heat",
+            "crazyDave": ""
+        },
+        "Red Skull (0-S)": {
+            "awardScreen": "Required skull for unlocking the exit from 0-S!",
+            "crazyDave": ""
+        },
+        "Red Skull (1-1)": {
+            "awardScreen": "One of the two skulls required for completing level 1-1!",
+            "crazyDave": ""
+        },
+        "Red Skull (1-2)": {
+            "awardScreen": "One of the two optional skulls for level 1-2!",
+            "crazyDave": ""
+        },
+        "Red Skull (1-3)": {
+            "awardScreen": "A skull that can lead to an exit from level 1-3!",
+            "crazyDave": ""
+        },
+        "Red Skull (1-E)": {
+            "awardScreen": "Skull for level 1-E that will... disconnect the power?",
+            "crazyDave": ""
+        },
+        "Red Skull (2-3)": {
+            "awardScreen": "One of the two skulls required for completing level 2-3!",
+            "crazyDave": ""
+        },
+        "Red Skull (2-4)": {
+            "awardScreen": "One of the two skulls required for completing level 2-4!",
+            "crazyDave": ""
+        },
+        "Red Skull (4-2)": {
+            "awardScreen": "One of the two skulls required for completing level 4-2!",
+            "crazyDave": ""
+        },
+        "Red Skull (5-2)": {
+            "awardScreen": "This skull can summon wooden platforms in level 5-2!",
+            "crazyDave": ""
+        },
+        "Red Skull (5-3)": {
+            "awardScreen": "This skull can open the split-color door in level 5-3!",
+            "crazyDave": ""
+        },
+        "Red Skull (6-1)": {
+            "awardScreen": "This skull will open the second half of level 6-1!",
+            "crazyDave": ""
+        },
+        "Red Skull (7-1)": {
+            "awardScreen": "One of the two skulls required for completing level 7-1!",
+            "crazyDave": ""
+        },
+        "Red Skull (7-2)": {
+            "awardScreen": "This skull is required to place a bomb in level 7-2!",
+            "crazyDave": ""
+        },
+        "Red Skull (7-S)": {
+            "awardScreen": "One of the two skulls required to start a cleaning session in level 7-S!",
+            "crazyDave": ""
+        },
+        "Red Skull (8-1)": {
+            "awardScreen": "One of the two skulls required for unlocking the second half of level 8-1!",
+            "crazyDave": ""
+        },
+        "Red Skull (8-2)": {
+            "awardScreen": "One of the two skulls required for completing level 8-2!",
+            "crazyDave": ""
+        },
+        "Red Skull (8-3)": {
+            "awardScreen": "Required skull for completing level 8-3!",
+            "crazyDave": ""
+        },
+        "Red Skull (8-4)": {
+            "awardScreen": "Optional skull that can activate the wind tunnel fan in level 8-4!",
+            "crazyDave": ""
+        },
+        "Revolver - Alternate": {
+            "awardScreen": "{{player}} can switch revolvers to an alternate mode!",
+            "crazyDave": ""
+        },
+        "Revolver - Marksman": {
+            "awardScreen": "Revolver that lets {{player}} throw coins!",
+            "crazyDave": "I heard this weapon can generate coins. Is it powered by Marigolds?"
+        },
+        "Revolver - Piercer": {
+            "awardScreen": "Revolver that lets {{player}} charge a piercing shot!",
+            "crazyDave": "This looks like a RAYGUN!"
+        },
+        "Revolver - Sharpshooter": {
+            "awardScreen": "Revolver with the ability to shoot bullets that can bounce between walls and enemies!",
+            "crazyDave": "You can spin this thing like a cowboy!"
+        },
+        "Revolver - Standard": {
+            "awardScreen": "{{player}} can switch revolvers to a standard mode!",
+            "crazyDave": "Quick but deadly!"
+        },
+        "Rocket Launcher - Firestarter": {
+            "awardScreen": "Rocket launcher that can spill gasoline!",
+            "crazyDave": "You can buy this, but Torchwood is great for starting fire too!"
+        },
+        "Rocket Launcher - Freezeframe": {
+            "awardScreen": "Rocket launcher that can freeze rockets in mid-air!",
+            "crazyDave": "Does {{player}} know something about rocket riding?"
+        },
+        "Rocket Launcher - S.R.S. Cannon": {
+            "awardScreen": "Rocket launcher that can launch a cannonball!",
+            "crazyDave": "Sharp Roses Strike? Save Redeeming Souls? Stay Rarely Serious?"
+        },
+        "Secondary Fire - Attractor": {
+            "awardScreen": "{{player}} can shoot magnets using the Attractor!",
+            "crazyDave": ""
+        },
+        "Secondary Fire - Core Eject": {
+            "awardScreen": "{{player}} can throw grenades using Core Eject!",
+            "crazyDave": ""
+        },
+        "Secondary Fire - Firestarter": {
+            "awardScreen": "{{player}} can spill gasoline using Firestarter!",
+            "crazyDave": ""
+        },
+        "Secondary Fire - Freezeframe": {
+            "awardScreen": "{{player}} can freeze rockets in mid-air using Freezeframe!",
+            "crazyDave": ""
+        },
+        "Secondary Fire - JumpStart": {
+            "awardScreen": "{{player}} can throw an electric cable at enemies using JumpStart!",
+            "crazyDave": ""
+        },
+        "Secondary Fire - Marksman": {
+            "awardScreen": "{{player}} can throw coins using Marksman!",
+            "crazyDave": ""
+        },
+        "Secondary Fire - Overheat": {
+            "awardScreen": "{{player}} can shoot quick bursts of bullets using Overheat!",
+            "crazyDave": ""
+        },
+        "Secondary Fire - Piercer": {
+            "awardScreen": "{{player}} can charge piercing shots using Piercer!",
+            "crazyDave": ""
+        },
+        "Secondary Fire - Pump Charge": {
+            "awardScreen": "{{player}} can increase the power of the next shot using Pump Charge!",
+            "crazyDave": ""
+        },
+        "Secondary Fire - S.R.S. Cannon": {
+            "awardScreen": "{{player}} can charge and shoot a big cannonball using S.R.S. Cannon!",
+            "crazyDave": ""
+        },
+        "Secondary Fire - Sawed-On": {
+            "awardScreen": "{{player}} can charge and shoot a chainsaw using Sawed-On!",
+            "crazyDave": ""
+        },
+        "Secondary Fire - Sharpshooter": {
+            "awardScreen": "{{player}} can charge bouncing shots using Sharpshooter!",
+            "crazyDave": ""
+        },
+        "Short-Term Sandstorm": {
+            "awardScreen": "",
+            "crazyDave": ""
+        },
+        "Shotgun - Alternate": {
+            "awardScreen": "{{player}} can switch shotguns for jackhammers!",
+            "crazyDave": "For some reason, Jackhammer is considered a weapon in {{game}}. Don't tell {{player}} that we have CANNONS shooting COBS!"
+        },
+        "Shotgun - Core Eject": {
+            "awardScreen": "Shotgun with the ability to throw a grenade-like projectile!",
+            "crazyDave": "That's a shotgun and a grenade launcher in one weapon!"
+        },
+        "Shotgun - Pump Charge": {
+            "awardScreen": "Shotgun with the ability to increase the power of the next shot!",
+            "crazyDave": "How many pumps can you do before this weapon EXPLODES?"
+        },
+        "Shotgun - Sawed-On": {
+            "awardScreen": "Shotgun with a built-in chainsaw!",
+            "crazyDave": "Once I saw you on a seesaw..."
+        },
+        "Shotgun - Standard": {
+            "awardScreen": "{{player}} can switch jackhammers for shotguns!",
+            "crazyDave": "Nothing beats a good ol' SHOTGUN!"
+        },
+        "Slam": {
+            "awardScreen": "Now {{player}} can use slam!",
+            "crazyDave": ""
+        },
+        "Slide": {
+            "awardScreen": "Now {{player}} can slide!",
+            "crazyDave": ""
+        },
+        "Soap": {
+            "awardScreen": "Item that can insta-kill one enemy!",
+            "crazyDave": "soap"
+        },
+        "Stamina Bar": {
+            "awardScreen": "{{player}} can dash more often!",
+            "crazyDave": "I ate one of those, tastes awful. What kind of taste is \"stamina\" anyway?"
+        },
+        "Stamina Limiter": {
+            "awardScreen": "{{player}} can't dash for 15 seconds!",
+            "crazyDave": ""
+        },
+        "Violence Switch I": {
+            "awardScreen": "First button in level 7-2 was activated!",
+            "crazyDave": ""
+        },
+        "Violence Switch II": {
+            "awardScreen": "Second button in level 7-2 was activated!",
+            "crazyDave": ""
+        },
+        "Violence Switch III": {
+            "awardScreen": "Third button in level 7-2 was activated!",
+            "crazyDave": ""
+        },
+        "Wall Jump": {
+            "awardScreen": "{{player}} can do more wall jumps!",
+            "crazyDave": ""
+        },
+        "Wall Jump Limiter": {
+            "awardScreen": "{{player}} can't use wall jumps for 15 seconds :(",
+            "crazyDave": ""
+        },
+        "Weapon Malfunction": {
+            "awardScreen": "{{player}} is unable to use weapon abilities for 15 seconds :(",
+            "crazyDave": ""
+        },
+        "Whiplash": {
+            "awardScreen": "Now {{player}} can pull themselves to hook points and strong enemies or pull weak enemies towards them!",
+            "crazyDave": "Turn {{player}} into Spiderman!"
+        }
+    },
+    "gameName": "ULTRAKILL"
+}
